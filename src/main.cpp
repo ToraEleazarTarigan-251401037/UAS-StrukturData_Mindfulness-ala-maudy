@@ -2,11 +2,11 @@
 #include <vector>
 #include "data_paket.h"
 #include "fitur2_hash.h"
+#include "fitur5_traversal.h"
 
 // Nanti tinggal di-uncomment setelah file teman-temanmu selesai di-push:
 // #include "fitur1_3_sortsearch.h"
 // #include "fitur4_booking.h"
-// #include "fitur5_traversal.h"
 // #include "fitur6_7_optimasi.h"
 
 using namespace std;
@@ -66,7 +66,7 @@ int main() {
                 break;
             case 5:
                 // Panggil fungsi dari fitur5_traversal.h (Yuvensius)
-                cout << "[Info] Modul Fitur 5 (Yuvensius) siap dihubungkan.\n";
+                fitur5_Traversal();
                 break;
             case 6:
                 // Panggil fungsi dari fitur6_7_optimasi.h (Natanael)
