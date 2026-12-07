@@ -9,7 +9,6 @@
 #include <tuple>
 
 using namespace std;
-
 const int JUMLAH_TITIK_WISATA = 10;
 const int TARIF_PER_KM = 3500;
 
@@ -92,9 +91,10 @@ inline void fitur6_Dijkstra() {
 
     int tujuan;
     cout << "\nMasukkan titik tujuan (1-9): ";
-    cin >> tujuan;
-    if (tujuan < 1 || tujuan >= JUMLAH_TITIK_WISATA) {
-        cout << "Tujuan tidak valid. Masukkan 1-9." << endl;
+    if (!(cin >> tujuan)) {
+        cin.clear();
+        cin.ignore(10000, '\n');
+        cout << "Input harus berupa angka 1-9." << endl;
         return;
     }
     cout << "Jalur: ";

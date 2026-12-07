@@ -3,11 +3,11 @@
 #include "data_paket.h"
 #include "fitur2_hash.h"
 #include "fitur5_traversal.h"
+#include "fitur6_7_optimasi.h"
 
 // Nanti tinggal di-uncomment setelah file teman-temanmu selesai di-push:
 // #include "fitur1_3_sortsearch.h"
 // #include "fitur4_booking.h"
-// #include "fitur6_7_optimasi.h"
 
 using namespace std;
 
@@ -70,11 +70,11 @@ int main() {
                 break;
             case 6:
                 // Panggil fungsi dari fitur6_7_optimasi.h (Natanael)
-                cout << "[Info] Modul Fitur 6 (Natanael) siap dihubungkan.\n";
+                fitur6_Dijkstra();
                 break;
             case 7:
                 // Panggil fungsi dari fitur6_7_optimasi.h (Natanael)
-                cout << "[Info] Modul Fitur 7 (Natanael) siap dihubungkan.\n";
+                fitur7_MST();
                 break;
             case 8:
                 cout << "Terima kasih telah menggunakan Nusantara Tour & Travel!\n";
