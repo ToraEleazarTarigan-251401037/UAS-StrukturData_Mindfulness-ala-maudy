@@ -42,4 +42,4 @@ Aplikasi ini mengelola **20 dataset paket wisata** (kategori *Alam, Kuliner, Sej
 
 ## Link Video Presentasi YouTube
 * **Judul Video:** `UAS StrukturData_Nusantara Tour & Travel_Mindfulness ala maudy`
-* **Link YouTube:** [Masukkan Link Video YouTube di Sini]
+* **Link YouTube:** (https://youtu.be/56xmLd5fJeI)
