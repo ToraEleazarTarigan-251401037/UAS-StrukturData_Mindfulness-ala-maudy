@@ -4,10 +4,8 @@
 #include "fitur2_hash.h"
 #include "fitur5_traversal.h"
 #include "fitur6_7_optimasi.h"
-
-// Nanti tinggal di-uncomment setelah file teman-temanmu selesai di-push:
 #include "fitur1_3_sortsearch.h"
-// #include "fitur4_booking.h"
+#include "fitur4_booking.h"
 
 using namespace std;
 
@@ -48,19 +46,19 @@ int main() {
             case 0:
                 tampilkanTabelPaket(daftarPaket);
                 break;
-            case 1:
+            case 1: //Arie
                 fitur1_Sorting(daftarPaket);
                 break;
             case 2:
                 // Bagian Tora
                 hashPaket.menuCariID();
                 break;
-            case 3:
+            case 3: //Arie
                 fitur3_Searching(daftarPaket);
                 break;
             case 4:
                 // Panggil fungsi dari fitur4_booking.h (Athallah)
-                cout << "[Info] Modul Fitur 4 (Athallah) siap dihubungkan.\n";
+                fitur4_Booking();
                 break;
             case 5:
                 // Panggil fungsi dari fitur5_traversal.h (Yuvensius)
