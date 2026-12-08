@@ -6,7 +6,7 @@
 #include "fitur6_7_optimasi.h"
 
 // Nanti tinggal di-uncomment setelah file teman-temanmu selesai di-push:
-// #include "fitur1_3_sortsearch.h"
+#include "fitur1_3_sortsearch.h"
 // #include "fitur4_booking.h"
 
 using namespace std;
@@ -49,16 +49,14 @@ int main() {
                 tampilkanTabelPaket(daftarPaket);
                 break;
             case 1:
-                // Panggil fungsi dari fitur1_3_sortsearch.h (Arie)
-                cout << "[Info] Modul Fitur 1 (Arie) siap dihubungkan.\n";
+                fitur1_Sorting(daftarPaket);
                 break;
             case 2:
                 // Bagian Tora
                 hashPaket.menuCariID();
                 break;
             case 3:
-                // Panggil fungsi dari fitur1_3_sortsearch.h (Arie)
-                cout << "[Info] Modul Fitur 3 (Arie) siap dihubungkan.\n";
+                fitur3_Searching(daftarPaket);
                 break;
             case 4:
                 // Panggil fungsi dari fitur4_booking.h (Athallah)
